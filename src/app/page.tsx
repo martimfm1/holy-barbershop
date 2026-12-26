@@ -141,7 +141,6 @@ export default function Home() {
               <span>RUA EÇA DE QUEIROZ, 37</span>
               <span>AVEIRO, PT</span>
             </div>
-            <span className="hero-art-index" aria-hidden="true">5</span>
           </div>
 
           <div className="hero-bottom-line">
@@ -187,7 +186,7 @@ export default function Home() {
             </div>
 
             <aside className="booking-note">
-              <span className="booking-note-index">HOLY / 02</span>
+              <span className="booking-note-index">BEMARCA / 01</span>
               <div className="booking-note-content">
                 <p className="booking-note-title">Marca a tua visita.</p>
                 <p className="booking-note-copy">
