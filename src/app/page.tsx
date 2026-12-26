@@ -26,23 +26,51 @@ const team = [
   { name: "João Foschi", role: "Profissional" },
 ];
 
-const workPhotos = ["01", "02", "03", "04", "05", "06"];
+const workPhotos = [
+  { number: "01", file: "trabalho01.jpg" },
+  { number: "02", file: "trabalho-02.jpg" },
+  { number: "03", file: "trabalho-03.jpg" },
+  { number: "05", file: "trabalho-05.jpg" },
+  { number: "06", file: "trabalho-06.jpg" },
+];
 
 const localBusiness = {
   "@context": "https://schema.org",
   "@type": "BarberShop",
+  "@id": "https://holybarberaveiro.pt/#barbershop",
   name: "Holy BarberShop",
+  description:
+    "Barbearia em Aveiro com serviços de corte de cabelo, corte fade, barba e sobrancelhas. Marcações online.",
   url: "https://holybarberaveiro.pt/",
+  image: ["https://holybarberaveiro.pt/images/barbearia/barbearia-principal.jpg"],
+  logo: "https://holybarberaveiro.pt/logo.jpg",
   telephone: "+351234096053",
+  priceRange: "5 €–22 €",
+  areaServed: {
+    "@type": "City",
+    name: "Aveiro",
+  },
   sameAs: [INSTAGRAM_URL],
   address: {
     "@type": "PostalAddress",
     streetAddress: "R. Eça de Queiroz 37",
     postalCode: "3810-109",
     addressLocality: "Aveiro",
+    addressRegion: "Aveiro",
     addressCountry: "PT",
   },
   hasMap: MAPS_URL,
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Serviços de barbearia",
+    itemListElement: services.map((service) => ({
+      "@type": "Offer",
+      itemOffered: {
+        "@type": "Service",
+        name: service.name,
+      },
+    })),
+  },
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",
@@ -270,17 +298,17 @@ export default function Home() {
           </div>
 
           <div className="work-grid">
-            {workPhotos.map((number) => (
-              <figure className="work-card" key={number}>
+            {workPhotos.map((photo) => (
+              <figure className="work-card" key={photo.file}>
                 <PhotoFrame
-                  src={`/images/trabalhos/trabalho-${number}.jpg`}
-                  alt={`Trabalho ${number} realizado na Holy BarberShop`}
-                  label={`HOLY / ${number}`}
+                  src={`/images/trabalhos/${photo.file}`}
+                  alt={`Trabalho ${photo.number} realizado na Holy BarberShop`}
+                  label={`HOLY / ${photo.number}`}
                   className="work-photo"
                 />
                 <figcaption>
                   <span>TRABALHO</span>
-                  <strong>{number}</strong>
+                  <strong>{photo.number}</strong>
                 </figcaption>
               </figure>
             ))}

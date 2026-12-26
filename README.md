@@ -33,6 +33,10 @@ O site inclui serviços e preços fornecidos pela barbearia, equipa, horário, c
 
 As fotografias são carregadas a partir de `public/images/`. Consulta [docs/fotografias.md](docs/fotografias.md) para veres as pastas, os nomes exatos e os formatos esperados.
 
+## SEO
+
+O site tem metadados em Português de Portugal, canonical, Open Graph, Twitter Cards, favicon em `public/logo.jpg`, dados estruturados `BarberShop`, `robots.txt` e `sitemap.xml`. O domínio canónico configurado é `https://holybarberaveiro.pt`.
+
 ## Identidade
 
 - Principal: #524340
