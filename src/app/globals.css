@@ -275,9 +275,19 @@ button, a { touch-action: manipulation; }
   border: 1px solid rgba(249, 248, 248, 0.28);
   border-radius: 50%;
 }
-.orbit-one { transform: rotate(20deg) scaleX(0.7); }
-.orbit-two { transform: rotate(-35deg) scaleX(0.7); }
+.orbit-one { transform: rotate(20deg) scaleX(0.7); animation: orbit-drift 52s linear infinite; }
+.orbit-two { transform: rotate(-35deg) scaleX(0.7); animation: orbit-drift-reverse 68s linear infinite; }
 .orbit-three { inset: 22%; border-color: rgba(189, 196, 242, 0.78); }
+
+@keyframes orbit-drift {
+  from { transform: rotate(20deg) scaleX(0.7); }
+  to { transform: rotate(380deg) scaleX(0.7); }
+}
+
+@keyframes orbit-drift-reverse {
+  from { transform: rotate(-35deg) scaleX(0.7); }
+  to { transform: rotate(-395deg) scaleX(0.7); }
+}
 .orbit-core {
   position: absolute;
   inset: 36%;
@@ -908,4 +918,5 @@ button, a { touch-action: manipulation; }
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+  .orbit-one, .orbit-two { animation: none !important; }
 }
