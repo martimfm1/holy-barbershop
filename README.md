@@ -10,6 +10,10 @@ Website oficial da Holy BarberShop, em Aveiro.
 - CSS próprio e responsivo
 - Google Fonts: Space Grotesk e DM Sans
 
+## Deploy na Vercel
+
+Os deploys automáticos acionados por Git estão desativados em `vercel.json`, em todas as branches. Para publicar uma versão, usa um deploy manual pela CLI da Vercel.
+
 ## Desenvolvimento local
 
 npm install

@@ -9,7 +9,7 @@ export function MobileBookingBar() {
         target="_blank"
         rel="noreferrer"
       >
-        Marcar online <span aria-hidden="true">↗</span>
+        Marcar online
       </a>
       <a className="mobile-booking-call" href="tel:+351234096053">
         Ligar
