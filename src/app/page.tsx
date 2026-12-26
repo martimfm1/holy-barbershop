@@ -117,7 +117,7 @@ export default function Home() {
             <div className="hero-footnote">
               <span>ANTIGA RONY BARBER SHOP</span>
               <span className="hero-footnote-divider" aria-hidden="true" />
-              <span>DESDE MARÇO DE 2024</span>
+              <span>AQUISIÇÃO EM MARÇO DE 2024</span>
             </div>
           </div>
 
@@ -135,7 +135,7 @@ export default function Home() {
               <span className="orbit-point point-three">03</span>
               <span className="orbit-point point-four">04</span>
               <span className="orbit-point point-five">05</span>
-              <span className="orbit-core">H.</span>
+              <span className="orbit-core" />
             </div>
             <div className="hero-art-bottom">
               <span>RUA EÇA DE QUEIROZ, 37</span>
@@ -150,36 +150,14 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="intro-section section-shell" id="sobre">
-          <div className="intro-aside">
-            <SectionEyebrow number="01">A HOLY BARBER</SectionEyebrow>
-            <p className="intro-aside-note">Rua Eça de Queiroz, 37.</p>
-          </div>
-
-          <div className="intro-main">
-            <h2>
-              Uma barbearia <em>no centro de Aveiro.</em>
-            </h2>
-            <p className="intro-lead">Corte, fade, barba e sobrancelhas.</p>
-            <p className="body-copy">
-              Na Holy BarberShop podes consultar os serviços, os preços e a
-              duração de cada marcação. As reservas são feitas online através
-              da BEMARCA.
-            </p>
-            <Link className="underlined-link" href="#servicos">
-              Consultar serviços
-            </Link>
-          </div>
-        </section>
-
         <section className="services-section section-shell" id="servicos">
           <div className="section-heading">
             <div>
-              <SectionEyebrow number="02">SERVIÇOS E PREÇOS</SectionEyebrow>
+              <SectionEyebrow number="01">SERVIÇOS E PREÇOS</SectionEyebrow>
               <h2>
-                Cortes e cuidados
+                Corte, barba
                 <br />
-                <em>na Holy BarberShop.</em>
+                <em>e sobrancelhas.</em>
               </h2>
             </div>
             <p className="section-heading-note">
@@ -210,15 +188,14 @@ export default function Home() {
 
             <aside className="booking-note">
               <span className="booking-note-index">HOLY / 02</span>
-              <div className="booking-note-mark" aria-hidden="true">H.</div>
-              <div>
+              <div className="booking-note-content">
                 <p className="booking-note-title">Marca a tua visita.</p>
                 <p className="booking-note-copy">
                   Consulta a disponibilidade e escolhe o serviço na BEMARCA.
                 </p>
               </div>
               <a className="button button-light" href={BOOKING_URL} target="_blank" rel="noreferrer">
-                Marcar na BEMARCA 
+                Escolher horário
               </a>
               <span className="booking-note-footer">AVEIRO · PORTUGAL</span>
             </aside>
@@ -227,7 +204,7 @@ export default function Home() {
 
         <section className="team-section section-shell" id="equipa">
           <div className="team-heading">
-            <SectionEyebrow number="03">A NOSSA EQUIPA</SectionEyebrow>
+            <SectionEyebrow number="02">A NOSSA EQUIPA</SectionEyebrow>
             <h2>A equipa da <em>Holy BarberShop.</em></h2>
             <p className="section-heading-note">Gleison, Kennedy e João Foschi.</p>
           </div>
@@ -261,7 +238,7 @@ export default function Home() {
 
         <section className="story-section section-shell" id="gleison">
           <div className="story-label">
-            <SectionEyebrow number="04">A HISTÓRIA</SectionEyebrow>
+            <SectionEyebrow number="03">A HISTÓRIA</SectionEyebrow>
             <span className="story-label-note">PROPRIETÁRIO DA BARBEARIA</span>
           </div>
           <div className="story-content">
@@ -286,7 +263,7 @@ export default function Home() {
 
         <section className="contact-section section-shell" id="contactos">
           <div className="contact-heading">
-            <SectionEyebrow number="05">CONTACTOS</SectionEyebrow>
+            <SectionEyebrow number="04">CONTACTOS</SectionEyebrow>
             <h2>
               Visita-nos
               <br />
