@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import { SiteHeader } from "@/components/site-header";
 import { MobileBookingBar } from "@/components/mobile-booking-bar";
 
@@ -74,7 +75,7 @@ function SectionEyebrow({
   children,
 }: {
   number: string;
-  children: React.ReactNode;
+  children: ReactNode;
 }) {
   return (
     <div className="section-eyebrow">
@@ -128,7 +129,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="hero-art" aria-label="Identidade gráfica da Holy BarberShop">
+          <div className="hero-art" role="img" aria-label="Identidade gráfica da Holy BarberShop">
             <div className="hero-art-top">
               <span>HOLY / AVEIRO</span>
               <span>01 — 05</span>
@@ -290,7 +291,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="gallery-grid" aria-label="Galeria de fotografias a adicionar">
+          <div className="gallery-grid" role="group" aria-label="Galeria de fotografias a adicionar">
             <div className="gallery-placeholder gallery-placeholder-large">
               <span className="gallery-placeholder-index">01 / ESPAÇO</span>
               <span className="gallery-placeholder-title">Fotografia do espaço</span>
@@ -371,7 +372,7 @@ export default function Home() {
               Marcar com o Gleison <span aria-hidden="true">↗</span>
             </a>
           </div>
-          <div className="story-visual" aria-label="Fotografia de Gleison a adicionar">
+          <div className="story-visual" role="img" aria-label="Fotografia de Gleison a adicionar">
             <span className="story-visual-initial" aria-hidden="true">G.</span>
             <span className="story-visual-caption">RETRATO DE GLEISON · A ADICIONAR</span>
           </div>
