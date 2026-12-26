@@ -4,7 +4,6 @@ import Link from "next/link";
 import { useState } from "react";
 
 const navigation = [
-  { label: "Sobre", href: "#sobre" },
   { label: "Serviços", href: "#servicos" },
   { label: "Equipa", href: "#equipa" },
   { label: "História", href: "#gleison" },
