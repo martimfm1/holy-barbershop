@@ -20,17 +20,9 @@ const services = [
 ];
 
 const team = [
-  { initial: "G", name: "Gleison", role: "Proprietário · Profissional" },
-  { initial: "K", name: "Kennedy", role: "Profissional" },
-  { initial: "J", name: "João Foschi", role: "Profissional" },
-];
-
-const ritualMoments = [
-  { number: "01", title: "Chegada", text: "Um espaço para abrandar e dedicar tempo a ti." },
-  { number: "02", title: "Conversa", text: "O ponto de partida para encontrar o estilo certo." },
-  { number: "03", title: "Corte", text: "Técnica, intenção e atenção a cada detalhe." },
-  { number: "04", title: "Barba", text: "Cuidado e definição, ao teu ritmo." },
-  { number: "05", title: "Acabamento", text: "O último detalhe antes de voltares ao teu dia." },
+  { name: "Gleison", role: "Proprietário · Profissional" },
+  { name: "Kennedy", role: "Profissional" },
+  { name: "João Foschi", role: "Profissional" },
 ];
 
 const localBusiness = {
@@ -104,35 +96,35 @@ export default function Home() {
             </p>
 
             <h1>
-              Mais do que um corte.
-              <em>Uma experiência.</em>
+              Cortes e barba
+              <em>em Aveiro.</em>
             </h1>
 
             <p className="hero-description">
-              No centro de Aveiro, tratamos do teu corte e da tua barba ao
-              detalhe — para saíres da cadeira no teu melhor.
+              Estamos na Rua Eça de Queiroz, 37. Consulta os serviços e preços
+              e escolhe o teu horário através da BEMARCA.
             </p>
 
             <div className="hero-actions">
               <a className="button button-primary" href={BOOKING_URL} target="_blank" rel="noreferrer">
-                Reservar horário <span aria-hidden="true">↗</span>
+                Marcar na BEMARCA
               </a>
-              <Link className="text-link" href="#sobre">
-                Conhecer a Holy <span aria-hidden="true">↓</span>
+              <Link className="text-link" href="#servicos">
+                Ver serviços
               </Link>
             </div>
 
             <div className="hero-footnote">
-              <span>ANTIGA RONY BARBERSHOP 5 BICAS</span>
+              <span>ANTIGA RONY BARBER SHOP</span>
               <span className="hero-footnote-divider" aria-hidden="true" />
-              <span>DESDE 2024</span>
+              <span>DESDE MARÇO DE 2024</span>
             </div>
           </div>
 
           <div className="hero-art" role="img" aria-label="Identidade gráfica da Holy BarberShop">
             <div className="hero-art-top">
               <span>HOLY / AVEIRO</span>
-              <span>01 — 05</span>
+              <span>5 BICAS</span>
             </div>
             <div className="hero-art-center" aria-hidden="true">
               <div className="orbit orbit-one" />
@@ -146,39 +138,36 @@ export default function Home() {
               <span className="orbit-core">H.</span>
             </div>
             <div className="hero-art-bottom">
-              <span>O TEU MOMENTO</span>
+              <span>RUA EÇA DE QUEIROZ, 37</span>
               <span>AVEIRO, PT</span>
             </div>
             <span className="hero-art-index" aria-hidden="true">5</span>
           </div>
 
           <div className="hero-bottom-line">
-            <span>ESTILO, PERSONALIDADE E AUTENTICIDADE.</span>
-            <span>DESCE PARA DESCOBRIR <span aria-hidden="true">↓</span></span>
+            <span>RUA EÇA DE QUEIROZ, 37 · AVEIRO</span>
+            <span>MARCAÇÕES ATRAVÉS DA BEMARCA</span>
           </div>
         </section>
 
         <section className="intro-section section-shell" id="sobre">
           <div className="intro-aside">
             <SectionEyebrow number="01">A HOLY BARBER</SectionEyebrow>
-            <p className="intro-aside-note">Uma nova geração de barbearia.</p>
+            <p className="intro-aside-note">Rua Eça de Queiroz, 37.</p>
           </div>
 
           <div className="intro-main">
             <h2>
-              A tradição encontra <em>uma nova geração.</em>
+              Uma barbearia <em>no centro de Aveiro.</em>
             </h2>
-            <p className="intro-lead">Mais do que um corte. Uma experiência.</p>
+            <p className="intro-lead">Corte, fade, barba e sobrancelhas.</p>
             <p className="body-copy">
-              A Holy BarberShop nasce da paixão pela arte da barbearia e pelo
-              cuidado com cada detalhe. Inspirada na estética clássica das
-              barbearias tradicionais, mas com uma atitude jovem e
-              contemporânea, é um espaço onde estilo, personalidade e
-              autenticidade se encontram.
+              Na Holy BarberShop podes consultar os serviços, os preços e a
+              duração de cada marcação. As reservas são feitas online através
+              da BEMARCA.
             </p>
-            <p className="body-copy">Aqui, cada corte tem intenção. Cada detalhe conta.</p>
             <Link className="underlined-link" href="#servicos">
-              Descobrir os serviços <span aria-hidden="true">↗</span>
+              Consultar serviços
             </Link>
           </div>
         </section>
@@ -188,14 +177,14 @@ export default function Home() {
             <div>
               <SectionEyebrow number="02">SERVIÇOS E PREÇOS</SectionEyebrow>
               <h2>
-                O teu estilo,
+                Cortes e cuidados
                 <br />
-                <em>ao teu ritmo.</em>
+                <em>na Holy BarberShop.</em>
               </h2>
             </div>
             <p className="section-heading-note">
-              Do corte clássico ao fade, cada serviço é pensado para o teu
-              estilo. Escolhe o que procuras e reserva diretamente online.
+              Consulta os preços e a duração de cada serviço. A marcação é
+              feita diretamente na BEMARCA.
             </p>
           </div>
 
@@ -215,7 +204,6 @@ export default function Home() {
                     <span className="service-duration">{service.duration}</span>
                   </span>
                   <span className="service-price">{service.price}</span>
-                  <span className="service-arrow" aria-hidden="true">↗</span>
                 </a>
               ))}
             </div>
@@ -224,97 +212,24 @@ export default function Home() {
               <span className="booking-note-index">HOLY / 02</span>
               <div className="booking-note-mark" aria-hidden="true">H.</div>
               <div>
-                <p className="booking-note-title">O próximo corte começa aqui.</p>
+                <p className="booking-note-title">Marca a tua visita.</p>
                 <p className="booking-note-copy">
-                  Escolhe o serviço e encontra o horário que funciona para ti.
+                  Consulta a disponibilidade e escolhe o serviço na BEMARCA.
                 </p>
               </div>
               <a className="button button-light" href={BOOKING_URL} target="_blank" rel="noreferrer">
-                Marcar na BEMARCA <span aria-hidden="true">↗</span>
+                Marcar na BEMARCA 
               </a>
               <span className="booking-note-footer">AVEIRO · PORTUGAL</span>
             </aside>
           </div>
         </section>
 
-        <section className="ritual-section section-shell" id="ritual">
-          <div className="ritual-heading">
-            <SectionEyebrow number="03">O RITUAL</SectionEyebrow>
-            <div className="ritual-heading-main">
-              <h2>
-                Cinco momentos.
-                <br />
-                <em>Um só propósito.</em>
-              </h2>
-              <p>
-                Uma visita feita de pequenos detalhes. Da chegada ao último
-                olhar ao espelho, o importante é sentires que este momento é teu.
-              </p>
-            </div>
-          </div>
-
-          <div className="ritual-track">
-            {ritualMoments.map((moment) => (
-              <article className="ritual-item" key={moment.number}>
-                <span className="ritual-number">{moment.number}</span>
-                <span className="ritual-marker" aria-hidden="true" />
-                <h3>{moment.title}</h3>
-                <p>{moment.text}</p>
-              </article>
-            ))}
-          </div>
-
-          <div className="ritual-footer">
-            <span>AS 5 BICAS · UMA LIGAÇÃO À HISTÓRIA DO ESPAÇO</span>
-            <span>01 / 05 — 05 / 05</span>
-          </div>
-        </section>
-
-        <section className="gallery-section section-shell" id="galeria">
-          <div className="section-heading gallery-heading">
-            <div>
-              <SectionEyebrow number="04">A ARTE ESTÁ NOS DETALHES</SectionEyebrow>
-              <h2>
-                O espaço.
-                <br />
-                <em>As pessoas.</em>
-              </h2>
-            </div>
-            <div className="gallery-intro">
-              <p className="section-heading-note">
-                O ambiente e o trabalho da Holy BarberShop, vistos de perto.
-                Estamos a preparar esta seleção com fotografias reais da barbearia.
-              </p>
-              <a className="underlined-link" href={INSTAGRAM_URL} target="_blank" rel="noreferrer">
-                Acompanhar no Instagram <span aria-hidden="true">↗</span>
-              </a>
-            </div>
-          </div>
-
-          <div className="gallery-grid" role="group" aria-label="Galeria de fotografias a adicionar">
-            <div className="gallery-placeholder gallery-placeholder-large">
-              <span className="gallery-placeholder-index">01 / ESPAÇO</span>
-              <span className="gallery-placeholder-title">Fotografia do espaço</span>
-              <span className="gallery-placeholder-note">Imagem real a adicionar</span>
-            </div>
-            <div className="gallery-placeholder gallery-placeholder-tall">
-              <span className="gallery-placeholder-index">02 / CORTE</span>
-              <span className="gallery-placeholder-title">Detalhe de um corte</span>
-              <span className="gallery-placeholder-note">Imagem real a adicionar</span>
-            </div>
-            <div className="gallery-placeholder gallery-placeholder-wide">
-              <span className="gallery-placeholder-index">03 / BARBA</span>
-              <span className="gallery-placeholder-title">Cuidado e precisão</span>
-              <span className="gallery-placeholder-note">Imagem real a adicionar</span>
-            </div>
-          </div>
-        </section>
-
         <section className="team-section section-shell" id="equipa">
           <div className="team-heading">
-            <SectionEyebrow number="05">A NOSSA EQUIPA</SectionEyebrow>
-            <h2>Conhece <em>a equipa.</em></h2>
-            <p className="section-heading-note">As pessoas por detrás de cada corte.</p>
+            <SectionEyebrow number="03">A NOSSA EQUIPA</SectionEyebrow>
+            <h2>A equipa da <em>Holy BarberShop.</em></h2>
+            <p className="section-heading-note">Gleison, Kennedy e João Foschi.</p>
           </div>
 
           <div className="team-layout">
@@ -322,25 +237,23 @@ export default function Home() {
               {team.map((member, index) => (
                 <article className="team-member" key={member.name}>
                   <span className="team-index">{String(index + 1).padStart(2, "0")}</span>
-                  <div className="team-avatar" aria-hidden="true">{member.initial}</div>
                   <div className="team-member-info">
                     <h3>{member.name}</h3>
                     <p>{member.role}</p>
                   </div>
-                  <span className="team-member-mark" aria-hidden="true">HOLY</span>
                 </article>
               ))}
             </div>
 
             <aside className="team-booking">
-              <span className="team-booking-kicker">A TUA CADEIRA ESPERA POR TI</span>
-              <h3>Escolhe quem te <em>acompanha.</em></h3>
+              <span className="team-booking-kicker">MARCAÇÃO ONLINE</span>
+              <h3>Escolhe o teu <em>profissional.</em></h3>
               <p>
-                Marca online e escolhe o profissional com quem queres
-                agendar a tua visita.
+                Consulta a disponibilidade na BEMARCA e marca com o
+                profissional que preferes.
               </p>
               <a className="button button-primary" href={BOOKING_URL} target="_blank" rel="noreferrer">
-                Marcar na BEMARCA <span aria-hidden="true">↗</span>
+                Ver horários na BEMARCA
               </a>
             </aside>
           </div>
@@ -348,51 +261,44 @@ export default function Home() {
 
         <section className="story-section section-shell" id="gleison">
           <div className="story-label">
-            <SectionEyebrow number="06">A HISTÓRIA</SectionEyebrow>
-            <span className="story-label-note">DO RIO DE JANEIRO PARA AVEIRO</span>
+            <SectionEyebrow number="04">A HISTÓRIA</SectionEyebrow>
+            <span className="story-label-note">PROPRIETÁRIO DA BARBEARIA</span>
           </div>
           <div className="story-content">
-            <p className="story-overline">UMA HISTÓRIA DE MUDANÇA E DEDICAÇÃO</p>
+            <p className="story-overline">O PERCURSO</p>
             <h2>
               Gleison
-              <em>Owner · Holy BarberShop</em>
+              <em>Proprietário · Holy BarberShop</em>
             </h2>
             <p className="story-copy">
-              Natural do Rio de Janeiro, Gleison chegou a Portugal a 23 de
-              fevereiro de 2022, com o objetivo de construir o seu futuro. O
-              seu percurso na barbearia começou em Aveiro, na Rony Barber Shop,
-              onde deu os primeiros passos profissionais.
+              Gleison chegou a Portugal a 23 de fevereiro de 2022. Começou
+              o seu percurso profissional na Rony Barber Shop, em Aveiro.
             </p>
             <p className="story-copy">
-              Em março de 2024, adquiriu a barbearia. Desde então, dedica-se
-              diariamente a fazer crescer a Holy BarberShop e a cuidar de
-              cada pessoa que se senta na sua cadeira.
+              Em março de 2024, adquiriu a barbearia e deu continuidade ao
+              espaço, agora como Holy BarberShop.
             </p>
             <a className="underlined-link" href={BOOKING_URL} target="_blank" rel="noreferrer">
-              Marcar com o Gleison <span aria-hidden="true">↗</span>
+              Marcar com o Gleison
             </a>
-          </div>
-          <div className="story-visual" role="img" aria-label="Fotografia de Gleison a adicionar">
-            <span className="story-visual-initial" aria-hidden="true">G.</span>
-            <span className="story-visual-caption">RETRATO DE GLEISON · A ADICIONAR</span>
           </div>
         </section>
 
         <section className="contact-section section-shell" id="contactos">
           <div className="contact-heading">
-            <SectionEyebrow number="07">CONTACTOS</SectionEyebrow>
+            <SectionEyebrow number="05">CONTACTOS</SectionEyebrow>
             <h2>
-              Estamos à
+              Visita-nos
               <br />
-              <em>tua espera.</em>
+              <em>em Aveiro.</em>
             </h2>
             <p>
-              Visita-nos em Aveiro. Passa por cá ou marca o teu próximo
-              horário online.
+              Estamos na Rua Eça de Queiroz, 37. Consulta o horário ou faz
+              a tua marcação online.
             </p>
             <div className="contact-actions">
               <a className="button button-primary" href={BOOKING_URL} target="_blank" rel="noreferrer">
-                Marcar horário <span aria-hidden="true">↗</span>
+                Marcar horário 
               </a>
               <a className="text-link" href="tel:+351234096053">Ligar 234 096 053</a>
             </div>
@@ -407,7 +313,7 @@ export default function Home() {
                 3810-109 Aveiro, Portugal
               </address>
               <a className="underlined-link" href={MAPS_URL} target="_blank" rel="noreferrer">
-                Obter direções <span aria-hidden="true">↗</span>
+                Obter direções 
               </a>
             </div>
 
@@ -415,7 +321,7 @@ export default function Home() {
               <span className="contact-detail-label">TELEFONE</span>
               <a href="tel:+351234096053">234 096 053</a>
               <a className="underlined-link" href={INSTAGRAM_URL} target="_blank" rel="noreferrer">
-                Instagram <span aria-hidden="true">↗</span>
+                Instagram 
               </a>
             </div>
 
@@ -444,7 +350,7 @@ export default function Home() {
               referrerPolicy="no-referrer-when-downgrade"
             />
             <a href={MAPS_URL} target="_blank" rel="noreferrer">
-              Abrir no Google Maps <span aria-hidden="true">↗</span>
+              Abrir no Google Maps 
             </a>
           </div>
         </section>
@@ -456,7 +362,7 @@ export default function Home() {
             <Link className="footer-wordmark" href="#inicio">
               HOLY<span>.</span>
             </Link>
-            <p>Mais do que um corte.<br />Uma experiência.</p>
+            <p>Barbearia na Rua Eça de Queiroz, 37, em Aveiro.</p>
           </div>
 
           <div className="footer-links">
@@ -464,6 +370,7 @@ export default function Home() {
             <Link href="#sobre">Sobre</Link>
             <Link href="#servicos">Serviços</Link>
             <Link href="#equipa">Equipa</Link>
+            <Link href="#gleison">História</Link>
             <Link href="#contactos">Contactos</Link>
           </div>
 
@@ -476,9 +383,9 @@ export default function Home() {
           </div>
 
           <div className="footer-cta">
-            <span className="footer-label">O TEU PRÓXIMO CORTE</span>
+            <span className="footer-label">MARCAÇÃO ONLINE</span>
             <a className="footer-booking" href={BOOKING_URL} target="_blank" rel="noreferrer">
-              Reservar horário <span aria-hidden="true">↗</span>
+              Reservar horário
             </a>
           </div>
         </div>
@@ -486,7 +393,7 @@ export default function Home() {
         <div className="footer-bottom container">
           <span>© {new Date().getFullYear()} HOLY BARBERSHOP</span>
           <span>AVEIRO · PORTUGAL</span>
-          <Link href="#inicio">VOLTAR AO TOPO ↑</Link>
+          <Link href="#inicio">VOLTAR AO INÍCIO</Link>
         </div>
       </footer>
 
