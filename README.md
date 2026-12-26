@@ -31,7 +31,7 @@ npm run build
 
 O site inclui serviços e preços fornecidos pela barbearia, equipa, horário, contactos, ligação à BEMARCA, mapa e dados estruturados BarberShop.
 
-O logótipo e fotografias oficiais estão preparados para integração posterior. A galeria não utiliza imagens de stock.
+As fotografias são carregadas a partir de `public/images/`. Consulta [docs/fotografias.md](docs/fotografias.md) para veres as pastas, os nomes exatos e os formatos esperados.
 
 ## Identidade
 

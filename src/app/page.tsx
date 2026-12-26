@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { SiteHeader } from "@/components/site-header";
 import { MobileBookingBar } from "@/components/mobile-booking-bar";
+import { PhotoFrame } from "@/components/photo-frame";
 
 const BOOKING_URL = "https://online.bemarca.pt/#/online/web/ronybarbershop";
 const MAPS_URL =
@@ -24,6 +25,8 @@ const team = [
   { name: "Kennedy", role: "Profissional" },
   { name: "João Foschi", role: "Profissional" },
 ];
+
+const workPhotos = ["01", "02", "03", "04", "05", "06"];
 
 const localBusiness = {
   "@context": "https://schema.org",
@@ -121,27 +124,12 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="hero-art" role="img" aria-label="Identidade gráfica da Holy BarberShop">
-            <div className="hero-art-top">
-              <span>HOLY / AVEIRO</span>
-              <span>5 BICAS</span>
-            </div>
-            <div className="hero-art-center" aria-hidden="true">
-              <div className="orbit orbit-one" />
-              <div className="orbit orbit-two" />
-              <div className="orbit orbit-three" />
-              <span className="orbit-point point-one">01</span>
-              <span className="orbit-point point-two">02</span>
-              <span className="orbit-point point-three">03</span>
-              <span className="orbit-point point-four">04</span>
-              <span className="orbit-point point-five">05</span>
-              <span className="orbit-core" />
-            </div>
-            <div className="hero-art-bottom">
-              <span>RUA EÇA DE QUEIROZ, 37</span>
-              <span>AVEIRO, PT</span>
-            </div>
-          </div>
+          <PhotoFrame
+            src="/images/barbearia/barbearia-principal.jpg"
+            alt="Interior da Holy BarberShop, em Aveiro"
+            label="HOLY / AVEIRO"
+            className="hero-photo"
+          />
 
           <div className="hero-bottom-line">
             <span>RUA EÇA DE QUEIROZ, 37 · AVEIRO</span>
@@ -201,9 +189,40 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="space-section section-shell" id="espaco">
+          <div className="section-heading">
+            <div>
+              <SectionEyebrow number="02">O ESPAÇO</SectionEyebrow>
+              <h2>
+                Entra na
+                <em>Holy BarberShop.</em>
+              </h2>
+            </div>
+            <p className="section-heading-note">
+              Um espaço em Aveiro para cuidar do cabelo e da barba. Estas fotografias
+              mostram a barbearia por dentro.
+            </p>
+          </div>
+
+          <div className="space-gallery">
+            <PhotoFrame
+              src="/images/barbearia/barbearia-02.jpg"
+              alt="Vista do espaço da Holy BarberShop"
+              label="O ESPAÇO / 02"
+              className="space-photo space-photo-wide"
+            />
+            <PhotoFrame
+              src="/images/barbearia/barbearia-03.jpg"
+              alt="Outra perspetiva do interior da Holy BarberShop"
+              label="O ESPAÇO / 03"
+              className="space-photo"
+            />
+          </div>
+        </section>
+
         <section className="team-section section-shell" id="equipa">
           <div className="team-heading">
-            <SectionEyebrow number="02">A NOSSA EQUIPA</SectionEyebrow>
+            <SectionEyebrow number="03">A NOSSA EQUIPA</SectionEyebrow>
             <h2>A equipa da <em>Holy BarberShop.</em></h2>
             <p className="section-heading-note">Gleison, Kennedy e João Foschi.</p>
           </div>
@@ -235,9 +254,48 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="work-section section-shell" id="trabalhos">
+          <div className="section-heading">
+            <div>
+              <SectionEyebrow number="04">TRABALHOS</SectionEyebrow>
+              <h2>
+                Alguns dos
+                <em>nossos cortes.</em>
+              </h2>
+            </div>
+            <p className="section-heading-note">
+              Uma seleção de trabalhos feitos na Holy BarberShop. As fotografias
+              podem ser substituídas sempre que quiseres atualizar a galeria.
+            </p>
+          </div>
+
+          <div className="work-grid">
+            {workPhotos.map((number) => (
+              <figure className="work-card" key={number}>
+                <PhotoFrame
+                  src={`/images/trabalhos/trabalho-${number}.jpg`}
+                  alt={`Trabalho ${number} realizado na Holy BarberShop`}
+                  label={`HOLY / ${number}`}
+                  className="work-photo"
+                />
+                <figcaption>
+                  <span>TRABALHO</span>
+                  <strong>{number}</strong>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+
         <section className="story-section section-shell" id="gleison">
           <div className="story-label">
-            <SectionEyebrow number="03">A HISTÓRIA</SectionEyebrow>
+            <SectionEyebrow number="05">A HISTÓRIA</SectionEyebrow>
+            <PhotoFrame
+              src="/images/gleison/gleison.jpg"
+              alt="Retrato do Gleison, proprietário da Holy BarberShop"
+              label="GLEISON"
+              className="gleison-photo"
+            />
             <span className="story-label-note">PROPRIETÁRIO DA BARBEARIA</span>
           </div>
           <div className="story-content">
@@ -262,7 +320,7 @@ export default function Home() {
 
         <section className="contact-section section-shell" id="contactos">
           <div className="contact-heading">
-            <SectionEyebrow number="04">CONTACTOS</SectionEyebrow>
+            <SectionEyebrow number="06">CONTACTOS</SectionEyebrow>
             <h2>
               Visita-nos
               <br />
