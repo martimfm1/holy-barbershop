@@ -6,9 +6,8 @@ import { useState } from "react";
 const navigation = [
   { label: "Sobre", href: "#sobre" },
   { label: "Serviços", href: "#servicos" },
-  { label: "O ritual", href: "#ritual" },
-  { label: "Galeria", href: "#galeria" },
   { label: "Equipa", href: "#equipa" },
+  { label: "História", href: "#gleison" },
   { label: "Contactos", href: "#contactos" },
 ];
 
@@ -49,7 +48,7 @@ export function SiteHeader() {
           target="_blank"
           rel="noreferrer"
         >
-          Reservar <span aria-hidden="true">↗</span>
+          Reservar
         </a>
 
         <button
@@ -92,7 +91,7 @@ export function SiteHeader() {
           tabIndex={menuOpen ? 0 : -1}
           onClick={closeMenu}
         >
-          Reservar horário <span aria-hidden="true">↗</span>
+          Reservar horário
         </a>
       </nav>
     </header>
