@@ -177,7 +177,7 @@ button, a { touch-action: manipulation; }
   background: var(--color-clay);
   box-shadow: 0 0 0 5px rgba(207, 141, 128, 0.16);
 }
-.hero h1, .section-heading h2, .intro-main h2, .team-heading h2, .contact-heading h2 {
+.hero h1, .section-heading h2, .team-heading h2, .contact-heading h2 {
   margin: 0;
   font-family: var(--font-display), sans-serif;
   font-size: clamp(54px, 6.1vw, 84px);
@@ -185,7 +185,7 @@ button, a { touch-action: manipulation; }
   letter-spacing: -0.075em;
   line-height: 0.99;
 }
-.hero h1 em, .section-heading h2 em, .intro-main h2 em, .team-heading h2 em, .contact-heading h2 em {
+.hero h1 em, .section-heading h2 em, .team-heading h2 em, .contact-heading h2 em {
   display: block;
   color: var(--color-primary);
   font-style: normal;
@@ -285,10 +285,6 @@ button, a { touch-action: manipulation; }
   border: 1px solid rgba(249, 248, 248, 0.3);
   border-radius: 50%;
   color: var(--color-paper);
-  font-family: var(--font-display), sans-serif;
-  font-size: clamp(54px, 7vw, 86px);
-  font-weight: 600;
-  letter-spacing: -0.1em;
 }
 .orbit-point {
   position: absolute;
@@ -308,17 +304,6 @@ button, a { touch-action: manipulation; }
 .point-three { right: 16%; bottom: 7%; }
 .point-four { bottom: 16%; left: 11%; }
 .point-five { top: 25%; left: 2%; }
-.hero-art-index {
-  position: absolute;
-  right: 20px;
-  bottom: 27px;
-  color: rgba(189, 196, 242, 0.16);
-  font-family: var(--font-display), sans-serif;
-  font-size: 170px;
-  font-weight: 700;
-  line-height: 0.8;
-  pointer-events: none;
-}
 .hero-bottom-line {
   position: absolute;
   right: 0;
@@ -334,31 +319,9 @@ button, a { touch-action: manipulation; }
   letter-spacing: 0.14em;
 }
 
-.intro-section {
-  display: grid;
-  grid-template-columns: 0.75fr 1.25fr;
-  gap: 80px;
-  padding-top: 125px;
-  padding-bottom: 145px;
-  border-top: 1px solid var(--color-border);
-}
 .section-eyebrow { color: var(--color-muted); }
 .section-eyebrow > span:first-child { color: var(--color-clay); }
 .eyebrow-line { width: 30px; height: 1px; background: var(--color-border); }
-.intro-aside-note {
-  max-width: 180px;
-  margin-top: 25px;
-  color: var(--color-muted);
-  font-family: var(--font-display), sans-serif;
-  font-size: 19px;
-  font-weight: 500;
-  letter-spacing: -0.04em;
-}
-.intro-main { max-width: 760px; }
-.intro-main h2 { max-width: 680px; font-size: clamp(42px, 5vw, 66px); line-height: 1.04; }
-.intro-lead { margin: 32px 0 9px; font-size: 18px; font-weight: 700; }
-.body-copy { max-width: 620px; margin: 0 0 14px; color: var(--color-muted); font-size: 15px; line-height: 1.85; }
-.intro-main .underlined-link { margin-top: 22px; }
 
 .services-section {
   padding-top: 110px;
@@ -397,25 +360,12 @@ button, a { touch-action: manipulation; }
   background: var(--color-primary);
   color: var(--color-paper);
 }
+.booking-note-content { margin-top: 52px; }
 .booking-note-index, .booking-note-footer, .team-booking-kicker {
   color: rgba(249, 248, 248, 0.66);
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.15em;
-}
-.booking-note-mark {
-  display: grid;
-  width: 78px;
-  height: 78px;
-  margin-block: 43px 28px;
-  place-items: center;
-  border: 1px solid rgba(249, 248, 248, 0.36);
-  border-radius: 50%;
-  color: var(--color-accent);
-  font-family: var(--font-display), sans-serif;
-  font-size: 44px;
-  font-weight: 600;
-  letter-spacing: -0.1em;
 }
 .booking-note-title { max-width: 205px; margin: 0; font-family: var(--font-display), sans-serif; font-size: 25px; font-weight: 600; letter-spacing: -0.055em; line-height: 1.1; }
 .booking-note-copy { margin: 13px 0 24px; color: rgba(249, 248, 248, 0.76); font-size: 12px; line-height: 1.7; }
@@ -563,10 +513,9 @@ button, a { touch-action: manipulation; }
   .hero { min-height: 630px; grid-template-columns: minmax(0, 1fr) minmax(300px, 0.85fr); gap: 35px; }
   .hero h1 { font-size: clamp(54px, 6vw, 70px); }
   .hero-art { min-height: 430px; }
-  .intro-section { gap: 50px; }
   .services-layout { grid-template-columns: minmax(0, 1fr) 260px; gap: 35px; }
   .team-layout { gap: 45px; }
-  .story-section { grid-template-columns: 0.45fr 1fr 0.75fr; gap: 30px; }
+  .story-section { grid-template-columns: 0.4fr 1.6fr; gap: 30px; }
   .footer-main { gap: 30px; }
 }
 
@@ -636,11 +585,6 @@ button, a { touch-action: manipulation; }
   .hero-art-center { width: min(83%, 330px); }
   .hero-bottom-line { bottom: 23px; font-size: 7px; }
 
-  .intro-section { grid-template-columns: 1fr; gap: 26px; padding-top: 82px; padding-bottom: 90px; }
-  .intro-aside-note { display: none; }
-  .intro-main h2 { font-size: clamp(41px, 9vw, 58px); }
-  .intro-lead { margin-top: 25px; }
-
   .services-section { padding-top: 83px; padding-bottom: 90px; }
   .section-heading { align-items: flex-start; flex-direction: column; gap: 20px; }
   .section-heading h2 { margin-top: 20px; font-size: clamp(45px, 10vw, 64px); }
@@ -650,7 +594,7 @@ button, a { touch-action: manipulation; }
   .service-name { font-size: 16px; }
   .service-price { font-size: 16px; }
   .booking-note { min-height: 280px; }
-  .booking-note-mark { margin-block: 25px 20px; }
+  .booking-note-content { margin-top: 25px; }
   .booking-note-title { max-width: 280px; font-size: 28px; }
 
   .team-section { padding-top: 88px; padding-bottom: 90px; }
