@@ -799,3 +799,31 @@ button, a { touch-action: manipulation; }
   .photo-frame-tag { font-size: 8px; }
   .gleison-photo { min-height: 270px; }
 }
+
+
+/* Retrato do Gleison: proporção original 842 × 1235 (vertical). */
+.story-section {
+  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+  align-items: start;
+}
+
+.gleison-photo {
+  width: 100%;
+  aspect-ratio: 842 / 1235;
+  min-height: 0;
+  height: auto;
+  background-position: center 38%;
+}
+
+@media (max-width: 780px) {
+  .story-section {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .gleison-photo {
+    width: min(100%, 430px);
+    aspect-ratio: 842 / 1235;
+    min-height: 0;
+    height: auto;
+  }
+}
