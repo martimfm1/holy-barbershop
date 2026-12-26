@@ -343,7 +343,6 @@ export default function Home() {
 
           <div className="footer-links">
             <span className="footer-label">EXPLORAR</span>
-            <Link href="#sobre">Sobre</Link>
             <Link href="#servicos">Serviços</Link>
             <Link href="#equipa">Equipa</Link>
             <Link href="#gleison">História</Link>
